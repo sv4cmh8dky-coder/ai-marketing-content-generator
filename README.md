@@ -18,7 +18,27 @@ An AI-powered marketing application designed to simplify the creation of brand-s
 
 ## Application Preview
 
-BrandCraft AI provides a dedicated campaign setup panel alongside a visual content workspace, allowing users to create, review, refine and manage marketing campaigns through a single interface.
+### Generated Marketing Campaign
+
+AI-generated marketing content combined with automatically retrieved brand product photographs.
+
+![Campaign Overview](campaign-overview.png)
+
+### Campaign History
+
+Saved campaigns with timestamps, platform details, language information and options to reopen or export previous campaigns.
+
+![Campaign History](campaign-history.png)
+
+### Application Information
+
+![About BrandCraft AI](about-brandcraft.png)
+
+### AI Configuration
+
+Configurable AI providers, models and image-search integration.
+
+![AI Settings](ai-settings.png)
 
 ## Technology Stack
 
@@ -46,9 +66,30 @@ Campaigns and input history are stored locally. API keys are not permanently sto
 
 ## Project Status
 
-Functional portfolio prototype with automated tests. Live image-search integration is pending validation. Image availability and content quality depend on external service responses.
+Functional portfolio prototype with automated and live application testing.
 
-Users are responsible for obtaining appropriate permissions before publishing retrieved brand imagery.
+### Testing Results
+
+- 16 automated Python tests passed.
+- JavaScript syntax validation passed.
+- Live Gemini content generation successful.
+- Live SerpApi product image retrieval successful.
+- Multiple campaign variations with distinct product photographs.
+- Brand and platform icon display successful.
+- English and German campaign history entries recorded.
+- Campaign saving and history display successful.
+
+### Demonstration Campaign
+
+- Brand: The Body Shop
+- Platform: Pinterest
+- Campaign: Winter body care
+- Format: Promotional post
+- Content variations: 2
+
+This is an independent software demonstration, not an official campaign or an affiliated project of The Body Shop.
+
+Image availability and content quality depend on external service responses. Users are responsible for obtaining appropriate permissions before publishing retrieved imagery.
 
 ## About This Project
 
